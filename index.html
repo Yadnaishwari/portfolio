@@ -6,7 +6,7 @@
 <title>Yad Gaikwad</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=IBM+Plex+Mono:wght@400;500&family=Rye&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#F7F4EC; --card:#FFFFFF; --card2:#F1ECE1; --border:rgba(34,21,18,.10);
@@ -607,6 +607,29 @@
       <div class="proj-grid">
 
         <div class="proj-card">
+          <a href="spill-the-chai.html">
+            <div class="proj-card-img" style="background:radial-gradient(circle at 30% 20%,#FBF3E4,#EBD9BC 70%);display:flex;align-items:center;justify-content:center;">
+              <span style="position:relative;z-index:1;font-family:'Rye',Georgia,serif;font-size:34px;color:#9b1b30;text-shadow:2px 2px 0 rgba(224,165,38,.45);margin-bottom:18px;">Spill the Chai</span>
+              <span class="pc-tag">Personal - Product Case Study</span>
+            </div>
+          </a>
+          <div class="proj-card-body">
+            <h3 class="pc-name">Spill the Chai</h3>
+            <p class="pc-desc">A website for a friend's roaming chai cart, run as a full product cycle: discovery, PRD with MoSCoW scope, design, QA against acceptance criteria, and launch on Vercel, with every decision logged.</p>
+            <details class="pc-story">
+              <summary><span class="car">&#9656;</span> Read the full story</summary>
+              <div class="pc-story-body">
+                <div class="pc-stage"><div class="k">Problem</div><p>A cart that moves loses customers who can't find it, can't check allergens, or can't reach the owner to book an event.</p></div>
+                <div class="pc-stage"><div class="k">Approach</div><p>Discovery without interviewing the user (it's a surprise gift), MoSCoW scope with testable acceptance criteria, and a wireframe before any styling.</p></div>
+                <div class="pc-stage"><div class="k">Build</div><p>A one-page static site where the menu, location and name all live in one file the owner can edit from her phone, and a broken edit fails soft.</p></div>
+                <div class="pc-stage"><div class="k">Outcome</div><p>All five must-haves pass QA and the site is deployed. Public launch is held until the hero art rights are cleared.</p></div>
+              </div>
+            </details>
+            <a class="pc-visit" href="spill-the-chai.html">Read the case study &rarr;</a>
+          </div>
+        </div>
+
+        <div class="proj-card">
           <a href="https://aaj-ki-taaza-khabar.vercel.app/" target="_blank" rel="noopener">
             <div class="proj-card-img" style="background-image:url('lifeos-shot.png');">
               <span class="pc-tag">Personal - Daily Life</span>
@@ -792,6 +815,12 @@ document.querySelectorAll(".skills-tabbtn").forEach(btn => {
     tabcard.querySelectorAll(".skills-tabpanel").forEach(p => p.classList.toggle("active", p.dataset.skilltab === target));
   });
 });
+// Open a tab from the address, e.g. index.html#projects
+(function(){
+  const id = location.hash.slice(1);
+  const btn = id && document.querySelector('.pillnav button[data-page="' + id + '"]');
+  if (btn) btn.click();
+})();
 </script>
 </body>
 </html>
