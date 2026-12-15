@@ -25,6 +25,8 @@
   .top{ background: linear-gradient(150deg, #241512 0%, #4A231F 45%, #9E2B2E 100%); color:#fff; }
   .top-inner{ max-width:900px; margin:0 auto; padding:18px 24px 96px; }
   .back{ font-family:var(--mono); font-size:12px; color:#fff; opacity:.85; text-decoration:none; }
+  .live{ display:inline-block; margin:0 0 26px; background:#fff; color:var(--chai); font-weight:700; font-size:14px; text-decoration:none; padding:10px 18px; border-radius:999px; }
+  .live:hover{ background:var(--paper); }
   .back:hover{ opacity:1; text-decoration:underline; }
   .eyebrow{ font-family:var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase; opacity:.8; margin:34px 0 8px; }
   h1{ font-family:"Rye", var(--serif); font-weight:400; font-size:clamp(38px,7vw,62px); line-height:1.05; margin:0 0 10px; letter-spacing:.01em; }
@@ -99,6 +101,7 @@
     <div class="eyebrow">Product case study · Personal</div>
     <h1>Spill the Chai</h1>
     <p class="lede">A friend is launching a roaming Indian-fusion chai cart in Chicago. I built her website as a Christmas gift, and I ran it as a full product cycle: discovery, PRD, scope, design, QA and launch. Every decision is logged below.</p>
+    <a class="live" href="https://spill-the-chai-phi.vercel.app/" target="_blank" rel="noopener">Visit the live site &#8599;</a>
     <div class="meta">
       <div><div class="k">My role</div><div class="v">Product manager (solo), with Claude as builder</div></div>
       <div><div class="k">Users</div><div class="v">Market-goers, office planners, the owner</div></div>
@@ -235,10 +238,10 @@
         <dt>Options</dt><dd>Shareable preview · GitHub + Vercel</dd>
         <dt>Chose</dt><dd>GitHub + Vercel, on my accounts first and transferred to the owner later</dd>
         <dt>Why</dt><dd>She gets a real URL that's hers to keep. Every push redeploys, and the whole thing can be handed over.</dd></dl></div>
-      <div class="dec"><h4><span class="n">D12</span>Held the public launch for image rights</h4><dl>
+      <div class="dec"><h4><span class="n">D12</span>Logged image rights as a launch risk</h4><dl>
         <dt>Risk</dt><dd>The hero illustration came from the web, and its rights are unknown.</dd>
-        <dt>Chose</dt><dd>Deploy now; share publicly only after the artist gives permission or the image is replaced</dd>
-        <dt>Why</dt><dd>Deploying and launching are separate steps. I logged it as a launch blocker rather than letting it slip through.</dd></dl></div>
+        <dt>Chose</dt><dd>Ship the site now; clear permission with the artist or swap the image before the owner uses it for her business</dd>
+        <dt>Why</dt><dd>A risk register keeps a known issue visible instead of letting it slip through at handoff.</dd></dl></div>
     </div>
   </section>
 
@@ -255,13 +258,13 @@
       <tr><td>R5</td><td>No horizontal scroll; tap targets 40px or larger; smallest text 12.5px; no console errors</td><td><span class="pill pass">Pass</span></td></tr>
       <tr><td>Design</td><td>Whole page in 4 phone scrolls or fewer (4.4 before the fix, 3.6 after)</td><td><span class="pill pass">Pass</span></td></tr>
     </table></div>
-    <p class="muted" style="margin-top:10px"><b>Launch blockers recorded:</b> hero image rights, and a test on a real phone and laptop. <b>Before the owner uses it:</b> confirm every ingredient and allergen, and replace the placeholder hours, handle and About text.</p>
+    <p class="muted" style="margin-top:10px"><b>Risks recorded:</b> hero image rights, and a test on a real phone and laptop. <b>Before the owner uses it:</b> confirm every ingredient and allergen, and replace the placeholder hours, handle and About text.</p>
   </section>
 
   <section>
     <div class="num">07 · Launch</div>
     <h2>Ship it, then hand it over</h2>
-    <p>The site lives in a private GitHub repo and deploys to Vercel automatically on every push. The handoff plan is to transfer the repo and Vercel project to the owner on Christmas, with a README showing her exactly which file to edit.</p>
+    <p>The site is <a href="https://spill-the-chai-phi.vercel.app/" target="_blank" rel="noopener">live on Vercel</a>. It lives in a private GitHub repo and redeploys automatically on every push. The handoff plan is to transfer the repo and Vercel project to the owner on Christmas, with a README showing her exactly which file to edit.</p>
   </section>
 
   <section>
